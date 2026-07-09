@@ -31,7 +31,7 @@
 
 - 👔 **Founder & CEO** at [Lightinup SRL](https://lightinup.it) - Revolutionizing the digital supply chain for "Made in Italy" manufacturing.
 - 🧠 **COO & Co-Founder** at [IPA Italia Holding](https://ipaita.com) - Strategic consulting, Machine Learning solutions, and protection of Intangible Assets.
-- 💻 **Founder & Tech Lead** at [Lumina Forge](https://luminaforge.lightinup.it) - Advanced software hub building complex B2C/B2B applications (iOS/watchOS/Cloud).
+- 💻 **Founder & Tech Lead** at [Lumina Forge](https://luminaforge.lightinup.it) - the world's first AI platform for bespoke luxury lighting design & industrialization — featured in Fortune Italia. 📌 Public showcase: [lumina-forge-showcase](https://github.com/grazianocostantino/lumina-forge-showcase).
 - 🔭 **Currently working on:** Designing Proprietary Large Language Models (LLMs) to automate corporate workflows with 100% data sovereignty.
 - 🤝 **Open to collaborate on:** AI/ML integrations, Big Data predictive modeling, and International Startup Scaling.
 - 📈 **Expertise:** Fundraising, Investor Decks, Startup Incorporation (EU, UK, USA, UAE).
